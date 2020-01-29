@@ -2,12 +2,12 @@
 There is a robotic carrom competition organized in the KLETECH university. The competition will be between two robots controlled by players.
 
 ***
-|Questions|Ansswers|Objective,Function or Constraints|
+|Questions|Answers|Objective,Function or Constraints|
 |-|-|-|
 |Should the machine be automatic or manual?|Machine should be semi-automatic.|Objective|
 |What should be the weight of the machine?|It should be light weight.|Objective|
 |What should be the cost of the machine?|It should not cost more than 6000 rupees.|Constraint|
-|How do you want the guidance for direction?|It should have laser guided direction.|Function|
+|How the direction should be guided?|The robots direction is guided by the laser.|Function|
 |Should the machine be user friendly?|Yes.|Objective|
 
 ***
