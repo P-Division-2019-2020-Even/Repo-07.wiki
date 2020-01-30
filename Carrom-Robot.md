@@ -1,4 +1,7 @@
- **Need Statement :**
+# TEAM 7 
+***
+
+**Need Statement :**
 There is a robotic carrom competition organized in the KLETECH university. The competition will be between two robots controlled by players.
 
 ***
