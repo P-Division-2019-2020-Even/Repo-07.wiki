@@ -1,1 +1,7 @@
-Welcome to the Repo-07 wiki!
+# TEAM 7
+**Team members :**
+* Bhuvan MC
+* Rashmi Kurtakoti
+* Sonu Kumar
+* Nikhita Banapur
+
