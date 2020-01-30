@@ -19,6 +19,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |1.|Machine should be user friendly.|
 |2.|Machine should be safe to use.|
 |3.|Machine should be stable.|
+|4.|Machine should be budget friendly.|
 
 ***
 ### Constraints :
