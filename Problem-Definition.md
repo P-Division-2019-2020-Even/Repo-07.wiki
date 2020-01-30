@@ -10,7 +10,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |What should be the cost of the machine?|It should not cost more than 6000 rupees.|Constraint|
 |What other features are expects?|The robots direction is guided by the laser.|Function|
 |Should the machine be user friendly?|Yes.|Objective|
-||||
+
 
 ***
 ### Objectives :
