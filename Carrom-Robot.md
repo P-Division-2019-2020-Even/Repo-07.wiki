@@ -40,8 +40,20 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 Design a player controlled carrom robot which is budget friendly, user friendly and a safe robot. It should be portable, light weight and stable. It should not cost more than 6000 rupees. It should have laser guided direction. It should be a semi-automatic robot which can be controlled by the player. It should be movable along ends of the carrom board. It should be able to set accurate striker direction to strike. It should be able to strike the coin with enough force to reach the desirable distance.   
 
 ***
-### Conceptual Design II
-
+ # Conceptual Design II
+|Sl.No|Functions|
+|-|-|
+|1.|guided direction|
+|2.|striking the striker|
+|3.|move along the ends for positioning|
+|4.|controlling options for the player|
+|5.|turning on and turning off|
+|6.|fitting the boat to the carrom board|
+|7.|return to striking position after striking|
+|8.|striking with sufficient force|
+|9.|rotation for desired position|
+|10.|grip to strike|
 
 ***
+### Function Tree 
 
