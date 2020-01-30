@@ -7,7 +7,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |Should the machine be automatic or manual?|Machine should be semi-automatic.|Objective|
 |What should be the weight of the machine?|It should be light weight.|Objective|
 |What should be the cost of the machine?|It should not cost more than 6000 rupees.|Constraint|
-|How should the direction be guided?|The robots direction is guided by the laser.|Function|
+|What other features are expects?|The robots direction is guided by the laser.|Function|
 |Should the machine be user friendly?|Yes.|Objective|
 ||||
 
@@ -42,7 +42,7 @@ Design a player controlled carrom robot which is budget friendly, user friendly 
 ***
  # Conceptual Design II
 |Sl.No|Functions|
-|-|-|
+
 |1.|guided direction|
 |2.|striking the striker|
 |3.|move along the ends for positioning|
