@@ -3,7 +3,7 @@
 a]components or parts used:
 Electronics:
 Mechanical:
-b]Mechanism/working Principle Identified:It is a robot intended to play carrom, it uses IR sensing technique & Lasers to Hit a coin.
+b]Mechanism/working Principle Identified:It is a robot intended to play carrom, it uses IR sensing technique & Lasers to Hit a  coin.
 c]Link:https://youtu.be/18IkxVzs_Zk
 
 
