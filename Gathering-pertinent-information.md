@@ -1,4 +1,4 @@
-1]## Laser guided carrom bot
+1]**Laser guided carrom bot**
 
 a]components or parts used:
 Electronics:
@@ -12,7 +12,7 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 
 
 
-![laser guided robot](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
+![](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
 
 ***
 2]Carrom playing robot
@@ -44,6 +44,8 @@ b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/rwhXXlFqi1s
 
 ![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
+
+***
 
 
 
