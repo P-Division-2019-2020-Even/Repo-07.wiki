@@ -1,9 +1,9 @@
 1]**Laser guided carrom bot**
 
 a]components or parts used:
-Electronics:
+Electronics:laser,photo diode,camera,motors,usb cable,IR sensor module,pcb
 Mechanical:
-b]Mechanism/working Principle Identified:It is a robot intended to play carrom, it uses IR sensing technique & Lasers to Hit a  coin.
+b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/18IkxVzs_Zk
 
 
@@ -18,7 +18,7 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 2]Carrom playing robot
 a]components or parts used:
 Electronics:
-Mechanical:
+Mechanical:steel rods
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/jHkRSSSksBA
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
@@ -26,7 +26,7 @@ c]Link:https://youtu.be/jHkRSSSksBA
 
 3]Carrom playing robotic arm
 a]components or parts used:
-Electronics:
+Electronics:Arduino board,dc motor,usb cable
 Mechanical:
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/0rSNukPwh3o
