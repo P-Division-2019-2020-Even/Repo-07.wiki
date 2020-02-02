@@ -1,8 +1,6 @@
 1]**Laser guided carrom bot**
 
-a]components or parts used:
-Electronics:laser,photo diode,camera,motors,usb cable,IR sensor module,pcb
-Mechanical:
+a]components or parts used:laser,photo diode,camera,motors,usb cable,IR sensor module,pcb
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/18IkxVzs_Zk
 
@@ -15,19 +13,16 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 ![](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
 
 ***
-2]Carrom playing robot
-a]components or parts used:
-Electronics:
-Mechanical:steel rods
+2]**Carrom playing robot**
+a]components or parts used:steel rods
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/jHkRSSSksBA
+
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
 ***
 
-3]Carrom playing robotic arm
-a]components or parts used:
-Electronics:Arduino board,dc motor,usb cable
-Mechanical:
+3]**Carrom playing robotic arm**
+a]components or parts used:Arduino board,dc motor,usb cable
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/0rSNukPwh3o
 
@@ -36,10 +31,8 @@ c]Link:https://youtu.be/0rSNukPwh3o
 
 ***
 
-4]Self Targeting and Ranging Intelligent carrom playing Robotic arm
+4]**Self Targeting and Ranging Intelligent carrom playing Robotic arm**
 a]components or parts used:
-Electronics:
-Mechanical:
 b]Mechanism/working Principle Identified:
 c]Link:https://youtu.be/rwhXXlFqi1s
 
