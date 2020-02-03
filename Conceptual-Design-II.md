@@ -20,7 +20,7 @@
 ![Screenshot (23)](https://user-images.githubusercontent.com/59957923/73639145-d1a9f480-4691-11ea-935e-3b1629887840.png)
 
 
-Sub systems identified :
+**Sub systems identified :**
 1. Interface unit
 2. Positioning unit
 3. Striking unit
