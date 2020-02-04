@@ -1,16 +1,15 @@
  # Conceptual Design II
 |Sl.No|Functions|
 |-|-|
-|1.|guided direction|
-|2.|striking the striker|
-|3.|move along the ends for positioning|
-|4.|controlling options for the player|
+|1.|guided directionning|
+|2.|hitting the striker|
+|3.|move along the ends of board|
+|4.|controlled by player|
 |5.|turning on and turning off|
-|6.|fitting the boat to the carrom board|
+|6.|fitting the bot to the carrom board|
 |7.|return to striking position after striking|
 |8.|striking with sufficient force|
 |9.|rotation for desired position|
-|10.|grip to strike|
 
 ***
 ##  Function Tree 
