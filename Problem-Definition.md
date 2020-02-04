@@ -10,7 +10,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |What should be the cost of the machine?|It should not cost more than 6000 rupees.|Constraint|
 |What other features are expects?|The robots direction is guided by the laser.|Function|
 |Should the machine be user friendly?|Yes.|Objective|
-
+|what is the time you want the bot to work continuously|minimum of 2.5 hours.|Constraint|
 
 ***
 ### Objectives :
@@ -26,6 +26,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |Sl.No|Constraints|
 |-|-|
 |1.|Machine should not cost more than 6000 rupees.|
+|2.|Machine should work continuously for 2.5 hours|
 ***
 ### Functions :
 |Sl.No|Functions|
