@@ -1,10 +1,8 @@
+
 1]**Laser guided carrom bot**
 
-a]components or parts used:laser,photo diode,camera,motors,usb cable,IR sensor module<br>
-
-b]Mechanism/working Principle Identified:This bot uses a camera to identify the coins and aligns the mechanical hand with pocket using 2 lasers which are attached to hand and photodiodes which are at the sides of pocket. <br>
-
-c]Link:https://youtu.be/18IkxVzs_Zk
+working :This bot can move from one end to another end of one side of board .For this it uses wheels out of board.This bot uses a camera to identify the coins and aligns the mechanical hand with pocket using 2 lasers which are attached to hand and photodiodes which are at the sides of pocket. <br>
+Link : https://youtu.be/18IkxVzs_Zk
 
 
 
@@ -18,35 +16,28 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 ***
 2]**Carrom playing robot**
 
-a] components or parts used:steel rods,wheels on both sides,robotic arm,arduino,relay module ,web camera
-
-b] Mechanism/working Principle Identified:
-
-c] Link:https://youtu.be/jHkRSSSksBA
+working : This robot is having two hands. It uses image recognision technology to identify coins and stricker on board and identifies the best shot .It brings the stricker to stricking position with its left hand.  It uses right hand for hitting the stricker.<br>
+Link : https://youtu.be/jHkRSSSksBA
 
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
 <br>Fig 2
 ***
 
-3]**Carrom playing robotic arm**
+3]**Automated carrom playing robot**
 
-a] components or parts used:Arduino board,dc motor,usb cable
-
-b] Mechanism/working Principle Identified:sliding mechanism
-
-c] Link:https://youtu.be/0rSNukPwh3o
+working : it identifies the coin and its colour by image processing .Position of all the coins is found.it determines the best shot and the angle to get the shot. It has a arm that will be placed on board to take a shot and it has holder for holding stricker.Arm moves along side of board.For stricker removal it uses electromagnetic machanism to pickup stricker from any position.
 
 
-![](https://i.ytimg.com/vi/0rSNukPwh3o/maxresdefault.jpg)
+c] Link:https://youtu.be/TM86_SEcwNo
+
+![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
 <br>Fig 3
 
 ***
 
 4]**Self Targeting and Ranging Intelligent carrom playing Robotic arm**
 
-a] components or parts used:Arduino board,dc motor,usb cable
-
-b] Mechanism/working Principle Identified:sliding mechanism
+working : 
 
 c] Link:https://youtu.be/rwhXXlFqi1s
 
@@ -54,6 +45,15 @@ c] Link:https://youtu.be/rwhXXlFqi1s
 <br>Fig 4
 
 ***
+
+
+
+
+
+
+
+
+
 
 
 
