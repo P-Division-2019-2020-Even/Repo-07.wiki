@@ -1,7 +1,7 @@
  # Conceptual Design II
 |Sl.No|Functions|
 |-|-|
-|1.|guided directionning|
+|1.|direction guiding|
 |2.|hitting the striker|
 |3.|move along the ends of board|
 |4.|controlled by player|
