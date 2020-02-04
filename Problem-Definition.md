@@ -49,11 +49,10 @@ Table 2:Observation from literature survey<br>
 ## 1.5 Establish Funstions
 |Sl.No|Functions|
 |-|-|
-|1.|Machine have a laser guided direction.|
+|1.|Machine have a laser to guide direction.|
 |2.|Machine should be controlled by the player.|
-|3.|Machine should have accurate control options.|
-|4.|Machine should be movable along the ends.|
-|5.|It should strike with enough force.|
+|3.|Machine should be movable along the ends.|
+|4.|It should strike with enough force.|
 
 ***
 **Problem Definition:-**
