@@ -29,11 +29,11 @@ working : it identifies the coin and its colour by image processing .Position of
 
 **4]Carrom bot with backshot**
 
-working : 
+working : It has 2 axis movement which facilitates all type of shots .Hits the stricker using the dc motor. 
 
 Link : https://youtu.be/rLeYTaSe_hE
 
-
+![bot](https://user-images.githubusercontent.com/59958031/73768337-d6a89a00-479e-11ea-8146-b7c8573aa438.jpeg)
 <br>Fig 4
 
 ***
