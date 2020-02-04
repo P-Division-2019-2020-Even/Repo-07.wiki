@@ -20,6 +20,7 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |2.|Machine should be safe to use.|
 |3.|Machine should be stable.|
 |4.|Machine should be budget friendly.|
+|5.|Machine should be semiautomatic.|
 
 ***
 ### Constraints :
