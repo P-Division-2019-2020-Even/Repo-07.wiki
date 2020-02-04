@@ -1,8 +1,10 @@
-
+# 1. Problem Definition
 **Need Statement :**
 There is a robotic carrom competition organized in the KLETECH university. The competition will be between two robots controlled by players.
 
 ***
+## 1.1 Question and answer
+                                        Table 1: Questions and answers
 |Questions|Answers|Objective,Function or Constraints|
 |-|-|-|
 |Should the machine be automatic or manual?|Machine should be semi-automatic.|Objective|
@@ -13,7 +15,20 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |what is the time you want the bot to work continuously|minimum of 2.5 hours.|Constraint|
 
 ***
-### Objectives :
+## 1.2 Basic Surveys and requirements
+                              ____Table 2:Observation from literature survey
+|Observation from Surveys|Requirements|
+|-|-|
+|1. Weight of Machine|It should be easy to carry and transportable|
+|2. Number of operations|The machine should work fine for at least 8 to 10 attempts|
+|3. Cost|Machine should be built with minimum budget|
+|4. Number of carrom coins to be fired|The machine should be able to fire one carrom coin at a time|
+|5. Materials to be used|Materials used to build, must be non toxic and light weight|
+
+
+***
+
+## 1.3 Identifying client's objectives
 |Sl.No|Objectives|
 |-|-|
 |1.|Machine should be user friendly.|
@@ -23,13 +38,13 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |5.|Machine should be semiautomatic.|
 
 ***
-### Constraints :
+## 1.4 Identifying client's constraints
 |Sl.No|Constraints|
 |-|-|
 |1.|Machine should not cost more than 6000 rupees.|
 |2.|Machine should work continuously for 2.5 hours|
 ***
-### Functions :
+## 1.5 Establish Funstions
 |Sl.No|Functions|
 |-|-|
 |1.|Machine have a laser guided direction.|
@@ -39,9 +54,8 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |5.|It should strike with enough force.|
 
 ***
-
- ###  Problem Definition
-Design a player controlled carrom robot which is budget friendly, user friendly and a safe robot. It should be portable, light weight and stable. It should not cost more than 6000 rupees. It should have laser guided direction. It should be a semi-automatic robot which can be controlled by the player. It should be movable along ends of the carrom board. It should be able to set accurate striker direction to strike. It should be able to strike the coin with enough force to reach the desirable distance.   
+**Problem Definition:-**
+_Design a player controlled carrom robot which is budget friendly, user friendly and a safe robot. It should be portable, light weight and stable. It should not cost more than 6000 rupees. It should have laser guided direction. It should be a semi-automatic robot which can be controlled by the player. It should be movable along ends of the carrom board. It should be able to set accurate striker direction to strike. It should be able to strike the coin with enough force to reach the desirable distance._
 
 ***
  
