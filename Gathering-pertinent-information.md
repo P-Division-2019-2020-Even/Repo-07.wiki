@@ -14,8 +14,8 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 
 ***
 2]**Carrom playing robot**
-a]components or parts used:steel rods,wheels on both sides,robotic arm
-b]Mechanism/working Principle Identified:
+a]components or parts used:steel rods,wheels on both sides,robotic arm,arduino,relay module ,web camera
+b]Mechanism/working Principle Identified: It has a mechanical hand with laser guides.The camera fixed to it will recognize the coins and diiferentiate colours . This bot uses laser and photodiode to direct the coin to carrom pocket and hits the striker.  
 c]Link:https://youtu.be/jHkRSSSksBA
 
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
