@@ -4,12 +4,6 @@
 working :This bot can move from one end to another end of one side of board .For this it uses wheels out of board.This bot uses a camera to identify the coins and aligns the mechanical hand with pocket using 2 lasers which are attached to hand and photodiodes which are at the sides of pocket. <br>
 Link : https://youtu.be/18IkxVzs_Zk
 
-
-
-
-
-
-
 ![](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
 <br>Fig 1
 
@@ -33,13 +27,13 @@ working : it identifies the coin and its colour by image processing .Position of
 
 ***
 
-4]**Self Targeting and Ranging Intelligent carrom playing Robotic arm**
+**4]Carrom bot with backshot**
 
 working : 
 
-c] Link:https://youtu.be/rwhXXlFqi1s
+Link : https://youtu.be/rLeYTaSe_hE
 
-![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
+
 <br>Fig 4
 
 ***
