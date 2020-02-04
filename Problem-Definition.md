@@ -4,7 +4,8 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 
 ***
 ## 1.1 Question and answer
-                                        Table 1: Questions and answers
+Table 1: Questions and answers<br>
+
 |Questions|Answers|Objective,Function or Constraints|
 |-|-|-|
 |Should the machine be automatic or manual?|Machine should be semi-automatic.|Objective|
@@ -15,8 +16,9 @@ There is a robotic carrom competition organized in the KLETECH university. The c
 |what is the time you want the bot to work continuously|minimum of 2.5 hours.|Constraint|
 
 ***
-## 1.2 Basic Surveys and requirements
-                              ____Table 2:Observation from literature survey
+## 1.2 Basic Surveys and requirements  
+Table 2:Observation from literature survey<br>
+                     
 |Observation from Surveys|Requirements|
 |-|-|
 |1. Weight of Machine|It should be easy to carry and transportable|
