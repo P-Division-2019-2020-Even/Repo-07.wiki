@@ -16,21 +16,21 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 
 ***
 2]**Carrom playing robot**
-a]components or parts used:steel rods,wheels on both sides,robotic arm,arduino,relay module ,web camera
+a] components or parts used:steel rods,wheels on both sides,robotic arm,arduino,relay module ,web camera
 
-b]Mechanism/working Principle Identified:
+b] Mechanism/working Principle Identified:
 
-c]Link:https://youtu.be/jHkRSSSksBA
+c] Link:https://youtu.be/jHkRSSSksBA
 
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
 ***
 
 3]**Carrom playing robotic arm**
-a]components or parts used:Arduino board,dc motor,usb cable
+a] components or parts used:Arduino board,dc motor,usb cable
 
-b]Mechanism/working Principle Identified:sliding mechanism
+b] Mechanism/working Principle Identified:sliding mechanism
 
-c]Link:https://youtu.be/0rSNukPwh3o
+c] Link:https://youtu.be/0rSNukPwh3o
 
 
 ![](https://i.ytimg.com/vi/0rSNukPwh3o/maxresdefault.jpg)
@@ -38,11 +38,11 @@ c]Link:https://youtu.be/0rSNukPwh3o
 ***
 
 4]**Self Targeting and Ranging Intelligent carrom playing Robotic arm**
-a]components or parts used:Arduino board,dc motor,usb cable
+a] components or parts used:Arduino board,dc motor,usb cable
 
-b]Mechanism/working Principle Identified:sliding mechanism
+b] Mechanism/working Principle Identified:sliding mechanism
 
-c]Link:https://youtu.be/rwhXXlFqi1s
+c] Link:https://youtu.be/rwhXXlFqi1s
 
 ![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
 
