@@ -16,6 +16,7 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 
 ***
 2]**Carrom playing robot**
+
 a] components or parts used:steel rods,wheels on both sides,robotic arm,arduino,relay module ,web camera
 
 b] Mechanism/working Principle Identified:
@@ -26,6 +27,7 @@ c] Link:https://youtu.be/jHkRSSSksBA
 ***
 
 3]**Carrom playing robotic arm**
+
 a] components or parts used:Arduino board,dc motor,usb cable
 
 b] Mechanism/working Principle Identified:sliding mechanism
@@ -38,6 +40,7 @@ c] Link:https://youtu.be/0rSNukPwh3o
 ***
 
 4]**Self Targeting and Ranging Intelligent carrom playing Robotic arm**
+
 a] components or parts used:Arduino board,dc motor,usb cable
 
 b] Mechanism/working Principle Identified:sliding mechanism
