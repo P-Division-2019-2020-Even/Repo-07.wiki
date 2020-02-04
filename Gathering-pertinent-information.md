@@ -26,9 +26,7 @@ Link : https://youtu.be/jHkRSSSksBA
 3]**Automated carrom playing robot**
 
 working : it identifies the coin and its colour by image processing .Position of all the coins is found.it determines the best shot and the angle to get the shot. It has a arm that will be placed on board to take a shot and it has holder for holding stricker.Arm moves along side of board.For stricker removal it uses electromagnetic machanism to pickup stricker from any position.
-
-
-c] Link:https://youtu.be/TM86_SEcwNo
+ Link:https://youtu.be/TM86_SEcwNo
 
 ![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
 <br>Fig 3
@@ -45,8 +43,15 @@ c] Link:https://youtu.be/rwhXXlFqi1s
 <br>Fig 4
 
 ***
-
-
+### List of some basic components required:
+|Sl.no|Components|Mechanism|
+|-|-|-|
+|1|DC Motor|For movement.|
+|2|Servo motor|To set Angular Position.|
+|3|Stepper motor|For getting precise control of movement.|
+|4|Arduino board|A micro-controller, can be used to control any mechanism.|
+|5|Sliders|To make the robot to move on a edge of carrom board.|
+|6|Laser module|For directionning purpose| 
 
 
 
