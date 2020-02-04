@@ -13,6 +13,7 @@ c]Link:https://youtu.be/18IkxVzs_Zk
 
 
 ![](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
+Fig 1
 
 ***
 2]**Carrom playing robot**
@@ -24,6 +25,7 @@ b] Mechanism/working Principle Identified:
 c] Link:https://youtu.be/jHkRSSSksBA
 
 ![](https://i.ytimg.com/vi/jHkRSSSksBA/hqdefault.jpg)
+Fig 2
 ***
 
 3]**Carrom playing robotic arm**
@@ -36,6 +38,7 @@ c] Link:https://youtu.be/0rSNukPwh3o
 
 
 ![](https://i.ytimg.com/vi/0rSNukPwh3o/maxresdefault.jpg)
+Fig 3
 
 ***
 
@@ -48,6 +51,7 @@ b] Mechanism/working Principle Identified:sliding mechanism
 c] Link:https://youtu.be/rwhXXlFqi1s
 
 ![](https://i.ytimg.com/vi/rwhXXlFqi1s/maxresdefault.jpg)
+Fig 4
 
 ***
 
