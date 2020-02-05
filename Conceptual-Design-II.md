@@ -1,5 +1,6 @@
  # Conceptual Design II And Product Architecture
 **2.1 Establishing functions** <br>
+
 |Sl.No|Functions|
 |-|-|
 |1.|direction guiding|
@@ -55,3 +56,44 @@
 |7.|Complexity |4|
 
 **2.6.2 Pugh Chart**
+
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|-|-|-|-|-|
+|User friendly|||||
+|Safety|||||
+|Cost|||||
+|Portability|||||
+|Enough force to strike|||||
+|Standard parts|||||
+|Complexity|||||
+|+ score|||||
+|- score|||||
+|Total|||||
+
+**2.6.3 Justification**
+
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
