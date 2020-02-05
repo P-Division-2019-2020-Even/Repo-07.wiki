@@ -30,5 +30,13 @@
 ## Morphological Chart
 ![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
 
+Concept Selection
+Weightage to objective
 
-
+|Sl No|Objectives|Weightages|
+|-|-|-|
+|1.|User Friendly||
+|2.|||
+|3.|Cost||
+|4.|||
+|5.|||
