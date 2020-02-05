@@ -31,7 +31,7 @@ Table 2:Observation from literature survey<br>
 ***
 
 ### 1.3 Identifying client's objectives
-Table 3: Objectives identified
+Table 3: Objectives identified <br>
 |Sl.No|Objectives|
 |-|-|
 |1.|Machine should be user friendly.|
@@ -42,14 +42,14 @@ Table 3: Objectives identified
 
 ***
 ### 1.4 Identifying client's constraints
-Table 4: Identified Constraints
+Table 4: Identified Constraints<br>
 |Sl.No|Constraints|
 |-|-|
 |1.|Machine should not cost more than 6000 rupees.|
 |2.|Machine should work continuously for 2.5 hours|
 ***
 ### 1.5 Establish Funstions
-Table 5: Identified Functions
+Table 5: Identified Functions<br>
 |Sl.No|Functions|
 |-|-|
 |1.|Machine have a laser to guide direction.|
