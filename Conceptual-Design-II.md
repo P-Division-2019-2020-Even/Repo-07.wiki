@@ -72,28 +72,37 @@
 
 **2.6.3 Justification**
 
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|Concepts|Objectives|Score Given|Justification|
+|-|-|-|-|
+|Concept 1||||
+||User friendly|||
+||Safety|||
+||Cost|||
+||Portability|||
+||Enough force to strike|||
+||Standard parts|||
+||Complexity|||
+|Concept 2||||
+||User friendly|||
+||Safety|||
+||Cost|||
+||Portability|||
+||Enough force to strike|||
+||Standard parts|||
+||Complexity|||
+|Concept 3||||
+||User friendly|||
+||Safety|||
+||Cost|||
+||Portability|||
+||Enough force to strike|||
+||Standard parts|||
+||Complexity|||
+|Concept 3||||
+||User friendly|||
+||Safety|||
+||Cost|||
+||Portability|||
+||Enough force to strike|||
+||Standard parts|||
+||Complexity|||
