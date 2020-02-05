@@ -98,7 +98,7 @@
 ||Enough force to strike|||
 ||Standard parts|||
 ||Complexity|||
-|Concept 3||||
+|Concept 4||||
 ||User friendly|||
 ||Safety|||
 ||Cost|||
