@@ -3,7 +3,7 @@
 There is a robotic carrom competition organized in the KLETECH university. The competition will be between two robots controlled by players.
 
 ***
-## 1.1 Question and answer
+### 1.1 Question and answer
 Table 1: Questions and answers<br>
 
 |Questions|Answers|Objective,Function or Constraints|
@@ -16,7 +16,7 @@ Table 1: Questions and answers<br>
 |what is the time you want the bot to work continuously|minimum of 2.5 hours.|Constraint|
 
 ***
-## 1.2 Basic Surveys and requirements  
+### 1.2 Basic Surveys and requirements  
 Table 2:Observation from literature survey<br>
                      
 |Observation from Surveys|Requirements|
@@ -30,7 +30,8 @@ Table 2:Observation from literature survey<br>
 
 ***
 
-## 1.3 Identifying client's objectives
+### 1.3 Identifying client's objectives
+Table 3: Objectives identified
 |Sl.No|Objectives|
 |-|-|
 |1.|Machine should be user friendly.|
@@ -40,13 +41,15 @@ Table 2:Observation from literature survey<br>
 |5.|Machine should be semiautomatic.|
 
 ***
-## 1.4 Identifying client's constraints
+### 1.4 Identifying client's constraints
+Table 4: Identified Constraints
 |Sl.No|Constraints|
 |-|-|
 |1.|Machine should not cost more than 6000 rupees.|
 |2.|Machine should work continuously for 2.5 hours|
 ***
-## 1.5 Establish Funstions
+### 1.5 Establish Funstions
+Table 5: Identified Functions
 |Sl.No|Functions|
 |-|-|
 |1.|Machine have a laser to guide direction.|
