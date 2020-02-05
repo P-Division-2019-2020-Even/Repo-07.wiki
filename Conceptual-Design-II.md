@@ -106,3 +106,5 @@
 ||Enough force to strike|||
 ||Standard parts|||
 ||Complexity|||
+
+**2.6.4 Selected Design**
