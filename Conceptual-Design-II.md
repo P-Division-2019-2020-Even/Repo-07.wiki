@@ -1,5 +1,6 @@
  # Conceptual Design II And Product Architecture
 **2.1 Establishing functions** <br>
+
 Table 6: List of all identified functions<br>
 
 |Sl.No|Functions|
@@ -45,7 +46,8 @@ Fig 2: Function clustering
 
 
 ### 2.6 Concept Selection <br>
-**2.6.1 Weightage to objective**
+**2.6.1 Weightage to objective** <br>
+
 Table 7: Assigned weights to objectives <br>
 
 |Sl No|Objectives|Weightages|
@@ -59,6 +61,7 @@ Table 7: Assigned weights to objectives <br>
 |7.|Complexity |4|
 
 **2.6.2 Pugh Chart** <br>
+
 Table 8: Pugh Chart<br>
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
