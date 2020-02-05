@@ -1,5 +1,6 @@
  # Conceptual Design II And Product Architecture
 **2.1 Establishing functions** <br>
+Table 6: List of all identified functions<br>
 
 |Sl.No|Functions|
 |-|-|
@@ -16,11 +17,12 @@
 ***
 ##  2.2 Function Tree 
 ![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
+Fig 1: Function tree of Carrom Bot
 
 ### 2.3 Function Clustering
 
 ![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
-
+Fig 2: Function clustering
 
 **2.3.1 Sub systems identified :**
 1. Interface unit
@@ -44,6 +46,7 @@
 
 ### 2.6 Concept Selection <br>
 **2.6.1 Weightage to objective**
+Table 7: Assigned weights to objectives <br>
 
 |Sl No|Objectives|Weightages|
 |-|-|-|
@@ -56,7 +59,7 @@
 |7.|Complexity |4|
 
 **2.6.2 Pugh Chart**
-
+Table 8: Pugh Chart
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
 |User friendly|||||
@@ -108,3 +111,6 @@
 ||Complexity|||
 
 **2.6.4 Selected Design**
+
+
+Fig 8: Selected design
