@@ -58,8 +58,9 @@ Table 7: Assigned weights to objectives <br>
 |6.|Standard parts|6|
 |7.|Complexity |4|
 
-**2.6.2 Pugh Chart**
-Table 8: Pugh Chart
+**2.6.2 Pugh Chart** <br>
+Table 8: Pugh Chart<br>
+
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
 |User friendly|||||
