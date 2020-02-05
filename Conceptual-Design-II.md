@@ -72,7 +72,7 @@ Table 7: Assigned weights to objectives <br>
 |4.|Portability|5|
 |5.|Enough force to strike|8|
 |6.|Standard parts|6|
-|7.|Complexity |4|
+|7.|Complexity level|4|
 
 **2.6.2 Pugh Chart** <br>
 
@@ -86,7 +86,7 @@ Table 8: Pugh Chart<br>
 |Portability|||||
 |Enough force to strike|||||
 |Standard parts|||||
-|Complexity|||||
+|Complexity level|||||
 |+ score|||||
 |- score|||||
 |Total|||||
@@ -102,7 +102,7 @@ Table 8: Pugh Chart<br>
 ||Portability|||
 ||Enough force to strike|||
 ||Standard parts|||
-||Complexity|||
+||Complexity level|||
 |Concept 2||||
 ||User friendly|||
 ||Safety|||
@@ -110,7 +110,7 @@ Table 8: Pugh Chart<br>
 ||Portability|||
 ||Enough force to strike|||
 ||Standard parts|||
-||Complexity|||
+||Complexity level|||
 |Concept 3||||
 ||User friendly|||
 ||Safety|||
@@ -118,7 +118,7 @@ Table 8: Pugh Chart<br>
 ||Portability|||
 ||Enough force to strike|||
 ||Standard parts|||
-||Complexity|||
+||Complexity level|||
 |Concept 4||||
 ||User friendly|||
 ||Safety|||
@@ -126,7 +126,7 @@ Table 8: Pugh Chart<br>
 ||Portability|||
 ||Enough force to strike|||
 ||Standard parts|||
-||Complexity|||
+||Complexity level|||
 
 **2.6.4 Selected Design**
 
