@@ -40,6 +40,9 @@ Fig 3: Morphological Chart
 ### 2.5 Concept Generation
 2.5.1 Concept 1
 
+
+![sketch](https://user-images.githubusercontent.com/59958031/73868692-ee4f5380-486e-11ea-900e-552d8b158800.jpeg)
+
 Fig 4: Conceptual Design 1
 
 2.5.2 Concept 2
