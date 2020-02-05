@@ -28,5 +28,7 @@
 ***
 
 ## Morphological Chart
+![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
+
 
 
