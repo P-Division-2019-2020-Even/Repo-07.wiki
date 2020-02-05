@@ -13,12 +13,12 @@
 
 ***
 ##  Function Tree 
-![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
-
+![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
 
 ### Function Clustering
 
-![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
+![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
+
 
 **Sub systems identified :**
 1. Interface unit
