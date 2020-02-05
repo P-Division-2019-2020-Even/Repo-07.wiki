@@ -35,14 +35,25 @@ Fig 2: Function clustering
 ## 2.4 Establishing Means - Morphological Chart
 ![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
 
+Fig 3: Morphological Chart
+
 ### 2.5 Concept Generation
 2.5.1 Concept 1
 
+Fig 4: Conceptual Design 1
+
 2.5.2 Concept 2
+
+Fig 5: Conceptual Design 2
 
 2.5.3 Concept 3
 
+Fig 6: Conceptual Design 3
+
 2.5.4 Concept 4
+
+Fig 7: Conceptual Design 4
+
 
 
 ### 2.6 Concept Selection <br>
