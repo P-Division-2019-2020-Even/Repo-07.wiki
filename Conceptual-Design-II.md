@@ -1,4 +1,5 @@
- # Conceptual Design II
+ # Conceptual Design II And Product Architecture
+**2.1 Establishing functions** <br>
 |Sl.No|Functions|
 |-|-|
 |1.|direction guiding|
@@ -12,26 +13,36 @@
 |9.|rotation for desired position|
 
 ***
-##  Function Tree 
+##  2.2 Function Tree 
 ![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
 
-### Function Clustering
+### 2.3 Function Clustering
 
 ![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
 
 
-**Sub systems identified :**
+**2.3.1 Sub systems identified :**
 1. Interface unit
 2. Positioning unit
 3. Striking unit
 4. Casing
 ***
 
-## Morphological Chart
+## 2.4 Establishing Means - Morphological Chart
 ![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
 
-Concept Selection
-Weightage to objective
+### 2.5 Concept Generation
+2.5.1 Concept 1
+
+2.5.2 Concept 2
+
+2.5.3 Concept 3
+
+2.5.4 Concept 4
+
+
+### 2.6 Concept Selection <br>
+**2.6.1 Weightage to objective**
 
 |Sl No|Objectives|Weightages|
 |-|-|-|
@@ -42,3 +53,5 @@ Weightage to objective
 |5.|Enough force to strike|8|
 |6.|Standard parts|6|
 |7.|Complexity |4|
+
+**2.6.2 Pugh Chart**
