@@ -35,8 +35,10 @@ Weightage to objective
 
 |Sl No|Objectives|Weightages|
 |-|-|-|
-|1.|User Friendly||
-|2.|||
-|3.|Cost||
-|4.|||
-|5.|||
+|1.|User friendly|6|
+|2.|Safety|4|
+|3.|Cost|7|
+|4.|Portability|5|
+|5.|Enough force to strike|8|
+|6.|Standard parts|6|
+|7.|Complexity |4|
