@@ -38,9 +38,9 @@ Table 3: Objectives identified <br>
 |1.|Machine should be user friendly.|
 |2.|Machine should be safe to use.|
 |3.|Machine should be stable.|
-|4.|Machine should be budget friendly.|
+|4.|Machine should be low cost.|
 |5.|Machine should be semiautomatic.|
-|6.|Machine should develop enough force to hit the stricker|
+|6.|Enough force to hit the stricker.|
 
 ***
 ### 1.4 Identifying client's constraints
@@ -48,7 +48,7 @@ Table 4: Identified Constraints<br>
 
 |Sl.No|Constraints|
 |-|-|
-|1.|Machine should not cost more than 6000 rupees.|
+|1.|Machine should not cost more than 4000 rupees.|
 |2.|Machine should work continuously for 2.5 hours|
 ***
 ### 1.5 Establish Funstions
@@ -63,7 +63,7 @@ Table 5: Identified Functions<br>
 
 ***
 **Problem Definition:-**
-_Design a player controlled carrom robot which is budget friendly, user friendly and a safe robot. It should be portable, light weight and stable. It should not cost more than 6000 rupees.It should work for minimum 2 hours 30 minutes  continuously. It should have laser guided direction. It should be a semi-automatic robot which can be controlled by the player. It should be movable along ends of the carrom board. It should be able to set accurate striker direction to strike. It should be able to strike the coin with enough force to reach the desirable distance._
+_Design a player controlled carrom robot which is of low cost, user friendly and a safe robot. It should be portable, light weight and stable. It should not cost more than 4000 rupees.It should work for minimum 2 hours 30 minutes  continuously. It should have laser guided direction. It should be a semi-automatic robot which can be controlled by the player. It should be movable along ends of the carrom board. It should be able to set accurate striker direction to strike. It should be able to strike the coin with enough force to reach the desirable distance._
 
 ***
  
