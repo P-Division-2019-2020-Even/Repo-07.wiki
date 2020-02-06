@@ -142,7 +142,7 @@ Table 8: Pugh Chart<br>
 ||Cost|-|The parts are costlier than the datum|
 ||Portability|+|It is stable and easily portable than the datum.|
 ||Enough force to strike|+|Spring mechanism creates more force than DC motor used in the datum.|
-||Complexity level|--||
+||Complexity level|--|Working and building is more complex than the datum.|
 
 **2.6.4 Selected Design**
 
