@@ -20,6 +20,9 @@ Table 6: List of all identified functions<br>
 ![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
 Fig 1: Function tree of Carrom Bot
 
+
+***
+
  ### 2.3 Function Clustering
 
 ![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
