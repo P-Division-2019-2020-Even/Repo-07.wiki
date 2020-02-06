@@ -120,7 +120,7 @@ Table 8: Pugh Chart<br>
 ||Safety|+|Screw mechanism is safer than Rack and pinion.|
 ||Cost|++|The parts used are easily available at lower cost.|
 ||Portability|0|It is equally portable as the datum.|
-||Enough force to strike|+|Stepper motor creates more controlled force than the DC motor.|
+||Enough force to strike|+|DC motor creates more controlled force than the Stepper motor.|
 ||Complexity level|-|It is more complex than datum.|
 |Concept 2||||
 ||User friendly|+|Joystick is more user friendly than others.|
