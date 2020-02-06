@@ -94,34 +94,34 @@ Table 8: Pugh Chart<br>
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
-|User friendly|0|-|Datum|-|
+|User friendly|+|+|Datum|-|
 |Safety|+|+|Datum|+|
 |Cost|++|+|Datum|-|
 |Portability|0|0|Datum|+|
 |Enough force to strike|+|+|Datum|+|
-|Complexity level|-|+|Datum|--|
-|+ score|26|23|0|17|
-|- score|4|6|0|21|
-|Total|22|17|0|-4|
+|Complexity level|-|0|Datum|--|
+|+ score|32|25|0|17|
+|- score|4|0|0|21|
+|Total|28|25|0|-4|
 
 **2.6.3 Justification**
 
 |Concepts|Objectives|Score Given|Justification|
 |-|-|-|-|
 |Concept 1||||
-||User friendly|||
-||Safety|||
-||Cost|||
-||Portability|||
-||Enough force to strike|||
-||Complexity level|||
+||User friendly|0|remote is easy to use than mobile app|
+||Safety|+|Screw mechanism is safer than Rack and pinion.|
+||Cost|++|The parts used are easily available at lower cost.|
+||Portability|0|It is equally portable as the datum.|
+||Enough force to strike|+|Stepper motor creates more controlled force than the DC motor.|
+||Complexity level|-|It is more complex than datum.|
 |Concept 2||||
-||User friendly|||
-||Safety|||
-||Cost|||
-||Portability|||
-||Enough force to strike|||
-||Complexity level|||
+||User friendly|+|Joystick is more user friendly than others.|
+||Safety|+|It is safer than datum since wheels are used here|
+||Cost|+|It costs lower than datum.|
+||Portability|0|It is same as that of datum.|
+||Enough force to strike|+|here servo motor is used which develops less force than datum.|
+||Complexity level|0|It is same as that of datum.|
 |Concept 3||||
 |[ _**Datum**_ ]|User friendly|||
 ||Safety|||
@@ -130,7 +130,7 @@ Table 8: Pugh Chart<br>
 ||Enough force to strike|||
 ||Complexity level|||
 |Concept 4||||
-||User friendly|||
+||User friendly|-||
 ||Safety|||
 ||Cost|||
 ||Portability|||
