@@ -40,6 +40,7 @@ Table 3: Objectives identified <br>
 |3.|Machine should be stable.|
 |4.|Machine should be budget friendly.|
 |5.|Machine should be semiautomatic.|
+|6.|Machine should develop enough force to hit the stricker|
 
 ***
 ### 1.4 Identifying client's constraints
