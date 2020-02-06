@@ -16,11 +16,11 @@ Table 6: List of all identified functions<br>
 |9.|rotation for desired position|
 
 ***
-##  2.2 Function Tree 
+  ### 2.2 Function Tree 
 ![Screenshot (29)](https://user-images.githubusercontent.com/59957923/73816581-fa0b2d80-480e-11ea-9e9d-a43299fe651b.png)
 Fig 1: Function tree of Carrom Bot
 
-### 2.3 Function Clustering
+ ### 2.3 Function Clustering
 
 ![Screenshot (27)](https://user-images.githubusercontent.com/59957923/73816570-f4154c80-480e-11ea-9cab-a762304f4c0d.png)
 Fig 2: Function clustering
@@ -32,10 +32,13 @@ Fig 2: Function clustering
 4. Casing
 ***
 
-## 2.4 Establishing Means - Morphological Chart
+ ### 2.4 Establishing Means - Morphological Chart
 ![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
 
 Fig 3: Morphological Chart
+
+
+***
 
 ### 2.5 Concept Generation
 2.5.1 Concept 1
@@ -62,6 +65,8 @@ Fig 6: Conceptual Design 3
 
 Fig 7: Conceptual Design 4
 
+
+***
 
 
 ### 2.6 Concept Selection <br>
