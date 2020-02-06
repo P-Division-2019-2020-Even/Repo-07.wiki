@@ -36,7 +36,9 @@ Fig 2: Function clustering
 ***
 
  ### 2.4 Establishing Means - Morphological Chart
-![Screenshot (31)](https://user-images.githubusercontent.com/59957923/73817069-18255d80-4810-11ea-9cd9-3a30fcc9790c.png)
+
+![Screenshot (35)](https://user-images.githubusercontent.com/59957923/73913621-81bf6d80-48dd-11ea-845c-ffc933ec192f.png)
+
 
 Fig 3: Morphological Chart
 
