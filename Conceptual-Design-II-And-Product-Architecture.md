@@ -95,13 +95,13 @@ Table 8: Pugh Chart<br>
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |-|-|-|-|-|
-|User friendly|||||
-|Safety|||||
-|Cost|||||
-|Portability|||||
-|Enough force to strike|||||
-|Standard parts|||||
-|Complexity level|||||
+|User friendly|||Datum||
+|Safety|||Datum||
+|Cost|||Datum||
+|Portability|||Datum||
+|Enough force to strike|||Datum||
+|Standard parts|||Datum||
+|Complexity level|||Datum||
 |+ score|||||
 |- score|||||
 |Total|||||
@@ -127,7 +127,7 @@ Table 8: Pugh Chart<br>
 ||Standard parts|||
 ||Complexity level|||
 |Concept 3||||
-||User friendly|||
+|[ _**Datum**_ ]|User friendly|||
 ||Safety|||
 ||Cost|||
 ||Portability|||
