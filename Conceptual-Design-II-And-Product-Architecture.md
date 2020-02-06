@@ -137,9 +137,9 @@ Table 8: Pugh Chart<br>
 ||Enough force to strike|||
 ||Complexity level|||
 |Concept 4||||
-||User friendly|-||
-||Safety|||
-||Cost|||
+||User friendly|-|It is equally user friendly as the datum.|
+||Safety|+|It is much safer than the datum.|
+||Cost|-|The parts are costlier than the datum|
 ||Portability|||
 ||Enough force to strike|||
 ||Complexity level|||
