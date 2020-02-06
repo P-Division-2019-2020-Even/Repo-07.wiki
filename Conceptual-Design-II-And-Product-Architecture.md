@@ -6,14 +6,13 @@ Table 6: List of all identified functions<br>
 |Sl.No|Functions|
 |-|-|
 |1.|direction guiding|
-|2.|hitting the striker|
+|2.|hitting the striker with enough force|
 |3.|move along the ends of board|
 |4.|controlled by player|
 |5.|turning on and turning off|
 |6.|fitting the bot to the carrom board|
-|7.|return to striking position after striking|
-|8.|striking with sufficient force|
-|9.|rotation for desired position|
+|7.|setting angle to strike|
+|8.|rotation for desired position|
 
 ***
   ### 2.2 Function Tree 
