@@ -66,7 +66,8 @@ Fig 6: Conceptual Design 3
 
 2.5.4 Concept 4
 
-![20200206_112218](https://user-images.githubusercontent.com/59957923/73909809-9b5bb780-48d3-11ea-8f76-46fc43d43328.jpg)
+
+![20200206_132430](https://user-images.githubusercontent.com/59957923/73917032-994e2480-48e4-11ea-893c-9ba9b03c76b4.jpg)
 
 Fig 7: Conceptual Design 4
 
