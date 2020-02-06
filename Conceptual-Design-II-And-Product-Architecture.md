@@ -140,9 +140,9 @@ Table 8: Pugh Chart<br>
 ||User friendly|-|It is equally user friendly as the datum.|
 ||Safety|+|It is much safer than the datum.|
 ||Cost|-|The parts are costlier than the datum|
-||Portability|||
-||Enough force to strike|||
-||Complexity level|||
+||Portability|+|It is stable and easily portable than the datum.|
+||Enough force to strike|+|Spring mechanism creates more force than DC motor used in the datum.|
+||Complexity level|--||
 
 **2.6.4 Selected Design**
 
