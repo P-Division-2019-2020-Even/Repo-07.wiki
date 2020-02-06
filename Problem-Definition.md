@@ -60,6 +60,7 @@ Table 5: Identified Functions<br>
 |2.|Machine should be controlled by the player.|
 |3.|Machine should be movable along the ends.|
 |4.|It should strike with enough force.|
+|5.|setting angle to strike|
 
 ***
 **Problem Definition:-**
