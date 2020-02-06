@@ -13,7 +13,7 @@ Table 1: Questions and answers<br>
 |What should be the cost of the machine?|It should not cost more than 6000 rupees.|Constraint|
 |What other features are expects?|The robots direction is guided by the laser.|Function|
 |Should the machine be user friendly?|Yes.|Objective|
-|what is the time you want the bot to work continuously|minimum of 2.5 hours.|Constraint|
+|what is the time you want the bot to work continuously?|minimum of 2.5 hours.|Constraint|
 
 ***
 ### 1.2 Basic Surveys and requirements  
