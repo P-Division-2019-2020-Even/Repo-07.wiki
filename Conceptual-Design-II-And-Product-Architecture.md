@@ -146,5 +146,6 @@ Table 8: Pugh Chart<br>
 
 **2.6.4 Selected Design**
 
+![r](https://user-images.githubusercontent.com/59957923/73917419-648e9d00-48e5-11ea-923e-8112e62813d3.jpg)
 
 Fig 8: Selected design
