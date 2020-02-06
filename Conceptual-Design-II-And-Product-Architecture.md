@@ -48,8 +48,7 @@ Fig 3: Morphological Chart
 ### 2.5 Concept Generation
 **2.5.1 Concept 1**
 
-![r](https://user-images.githubusercontent.com/59957923/73917419-648e9d00-48e5-11ea-923e-8112e62813d3.jpg)
-
+![20200206_143817](https://user-images.githubusercontent.com/59957923/73922260-d91a0980-48ee-11ea-980e-bbf872cf1e62.jpg)
 
 Fig 4: Conceptual Design 1
 
@@ -65,8 +64,7 @@ Fig 5: Conceptual Design 2
 
 **2.5.3 Concept 3**
 
-![20200206_112053](https://user-images.githubusercontent.com/59957923/73909651-36a05d00-48d3-11ea-88aa-f923260cf1ee.jpg)
-
+![20200206_143846](https://user-images.githubusercontent.com/59957923/73922276-e0411780-48ee-11ea-900b-80285dc5b65c.jpg)
 
 Fig 6: Conceptual Design 3
 
@@ -146,6 +144,6 @@ Table 8: Pugh Chart<br>
 
 **2.6.4 Selected Design**
 
-![r](https://user-images.githubusercontent.com/59957923/73917419-648e9d00-48e5-11ea-923e-8112e62813d3.jpg)
+![20200206_143817](https://user-images.githubusercontent.com/59957923/73922260-d91a0980-48ee-11ea-980e-bbf872cf1e62.jpg)
 
 Fig 8: Selected design
