@@ -53,15 +53,7 @@ Fig 3: Morphological Chart
 
 Fig 4: Conceptual Design 1
 
-**2.5.2 Concept 2**
 
-![20200206_131918](https://user-images.githubusercontent.com/59957923/73917230-006bd900-48e5-11ea-9bf7-dfceac2e07a3.jpg)
-
-
-![20200206_131935](https://user-images.githubusercontent.com/59957923/73917243-0661ba00-48e5-11ea-8982-61d4197bca11.jpg)
-
-
-Fig 5: Conceptual Design 2
 
 **2.5.3 Concept 3**
 
