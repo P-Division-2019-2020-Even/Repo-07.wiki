@@ -7,3 +7,5 @@
 ![screw mechanism](https://user-images.githubusercontent.com/59958031/79132961-dfce6c80-7dc8-11ea-9105-978ca1291fba.png)
 ## 4.Entire system
 ![entire system](https://user-images.githubusercontent.com/59958031/79135421-ec54c400-7dcc-11ea-95c2-e3c1f2226d20.png)
+### 3D Model File
+[3D model.zip](https://github.com/P-Division-2019-2020-Even/Repo-07/files/4470300/3D.model.zip)
