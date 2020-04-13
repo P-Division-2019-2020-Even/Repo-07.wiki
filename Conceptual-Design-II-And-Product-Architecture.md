@@ -53,7 +53,11 @@ Fig 3: Morphological Chart
 
 Fig 4: Conceptual Design 1
 
+**2.5.2 Concept 2**
 
+![rashmi](https://user-images.githubusercontent.com/60007074/79135596-3b9af480-7dcd-11ea-827c-3f974202447b.jpeg)
+
+Fig 5: Conceptual Design 2
 
 **2.5.3 Concept 3**
 
