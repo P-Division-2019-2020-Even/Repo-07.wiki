@@ -6,7 +6,7 @@
 ***
 
 ### Electronic Circuit Diagram
-
+![circuit diagram](https://user-images.githubusercontent.com/59957923/79258110-470f1e00-7ea8-11ea-8c2c-2318a34bf07e.jpg)
 
 
 ***
