@@ -18,18 +18,18 @@
 |-|-|-|-|
 |Material||||
 |Data|Yes|||
-|Spatial|Yes|Yes||
+|Spatial|Yes|Yes|Yes|
 ***
 ### 3.Casing 
 |casing|Stricking unit|Positioning unit|Indication|
 |-|-|-|-|
 |Material||||
 |Data||||
-|Spatial|Yes|Yes||
+|Spatial|Yes|Yes|Yes|
 ***
 ### 4.Indication Unit 
-|casing|Stricking unit|Positioning unit|Indication|
+|Indication|Stricking unit|Positioning unit|casing|
 |-|-|-|-|
 |Material||||
 |Data||||
-|Spatial|Yes|Yes||
+|Spatial|Yes|Yes|Yes|
