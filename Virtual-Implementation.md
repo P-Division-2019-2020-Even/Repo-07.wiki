@@ -40,5 +40,5 @@ We need 12 Volts battery. [we will be using direct adapter connection]
 ` weight = 25 grams = 0.025 kilograms`
 ` torque = 6 x 0.025 = 0.09 kg-cm`
  `0.09 kg-cm => 1000 rpm`
- _therefore, we chose 1000 rpm with torque 0.09 kg-cm_
+ _therefore, we chose 1000 rpm with torque 0.09 kg-cm._
 
