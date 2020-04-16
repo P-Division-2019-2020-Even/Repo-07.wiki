@@ -1,6 +1,5 @@
 ### Bill of Materials 
-
-![bill of materials](https://user-images.githubusercontent.com/59957923/79257734-af113480-7ea7-11ea-8a33-e47d735d39dd.png)
+![bill of materials 1](https://user-images.githubusercontent.com/59957923/79445863-f956fa80-7ffa-11ea-8a8c-b7905df47183.png)
 
 
 ***
