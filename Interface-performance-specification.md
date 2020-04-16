@@ -20,14 +20,14 @@
 |Data|Yes|||
 |Spatial|Yes|Yes||
 ***
-### 2.Casing 
+### 3.Casing 
 |casing|Stricking unit|Positioning unit|Indication|
 |-|-|-|-|
 |Material||||
 |Data||||
 |Spatial|Yes|Yes||
 ***
-### 2.Indication Unit 
+### 4.Indication Unit 
 |casing|Stricking unit|Positioning unit|Indication|
 |-|-|-|-|
 |Material||||
