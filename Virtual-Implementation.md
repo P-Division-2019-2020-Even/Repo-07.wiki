@@ -28,8 +28,8 @@ We need 12 Volts battery. [we will be using direct adapter connection]
 
 **Motor sizing**
 1. DC motor (Rotation) :
- radius = 5 cm
- weight = 200 grams = 0.2 kilograms
+ `radius = 5 cm`
+` weight = 200 grams = 0.2 kilograms`
  torque = 5 x 0.2 = 1 kg-cm
  1 kg-cm => 100 rpm
  But we need slow speed for rotation and accurate positioning.
