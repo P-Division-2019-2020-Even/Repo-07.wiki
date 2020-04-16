@@ -27,17 +27,18 @@
 We need 12 Volts battery. [we will be using direct adapter connection]
 
 **Motor sizing**
-1. DC motor (Rotation) : radius = 5 cm
-                         weight = 200 grams = 0.2 kilograms
-                         torque = 5 x 0.2 = 1 kg-cm
-                         1 kg-cm => 100 rpm
-                         But we need slow speed for rotation and accurate 
-                         positioning.
-                         _Therefore, we chose 10 rpm with torque 12 kg-cm._
+1. DC motor (Rotation) :
+ radius = 5 cm
+ weight = 200 grams = 0.2 kilograms
+ torque = 5 x 0.2 = 1 kg-cm
+ 1 kg-cm => 100 rpm
+ But we need slow speed for rotation and accurate positioning.
+ _Therefore, we chose 10 rpm with torque 12 kg-cm._
 
-2. DC motor (striking) : radius = 6 cm
-                         weight = 25 grams = 0.025 kilograms
-                         torque = 6 x 0.025 = 0.09 kg-cm
-                         0.09 kg-cm => 1000 rpm
-                         _therefore, we chose 1000 rpm with torque 0.09 kg-cm_
+2. DC motor (striking) : 
+ radius = 6 cm
+ weight = 25 grams = 0.025 kilograms
+ torque = 6 x 0.025 = 0.09 kg-cm
+ 0.09 kg-cm => 1000 rpm
+ _therefore, we chose 1000 rpm with torque 0.09 kg-cm_
 
