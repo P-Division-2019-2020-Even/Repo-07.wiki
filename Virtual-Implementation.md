@@ -5,7 +5,7 @@
 ***
 
 ### Electronic Circuit Diagram
-![circuit diagram](https://user-images.githubusercontent.com/59957923/79258110-470f1e00-7ea8-11ea-8c2c-2318a34bf07e.jpg)
+![Super Hillar (1)](https://user-images.githubusercontent.com/59958031/80314331-917c8d00-880e-11ea-8d70-4c8dc6c18c6d.png)
 
 
 ***
