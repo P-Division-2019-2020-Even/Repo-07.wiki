@@ -10,6 +10,7 @@
 
 
 ### 3D Model File
-[3D_ Model.zip](https://github.com/P-Division-2019-2020-Even/Repo-07/files/4540798/3D_.Model.zip)
+[3D_MODEL.zip](https://github.com/P-Division-2019-2020-Even/Repo-07/files/4603346/3D_MODEL.zip)
+
 ## Program
 [EE program.txt](https://github.com/P-Division-2019-2020-Even/Repo-07/files/4481565/EE.program.txt)
