@@ -6,7 +6,8 @@
 ## 3.Positioning subsystem-Screw mechanism
 ![screw mechanism](https://user-images.githubusercontent.com/59958031/79132961-dfce6c80-7dc8-11ea-9105-978ca1291fba.png)
 ## 4.Entire system
-![Annotation 2020-04-27 214618](https://user-images.githubusercontent.com/59958031/80395872-76bf1c80-88d1-11ea-8a7d-34ec04d3d662.png)
+![Annotation 2020-05-09 160207](https://user-images.githubusercontent.com/59958031/81472157-b2cc7880-9213-11ea-979f-fe107b8c4b4b.png)
+
 
 ### 3D Model File
 [3D_ Model.zip](https://github.com/P-Division-2019-2020-Even/Repo-07/files/4540798/3D_.Model.zip)
