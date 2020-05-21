@@ -6,7 +6,7 @@
 ## 3.Positioning subsystem-Screw mechanism
 ![screw mechanism](https://user-images.githubusercontent.com/59958031/79132961-dfce6c80-7dc8-11ea-9105-978ca1291fba.png)
 ## 4.Entire system
-![Annotation 2020-05-09 160207](https://user-images.githubusercontent.com/59958031/81472157-b2cc7880-9213-11ea-979f-fe107b8c4b4b.png)
+![Annotation 2020-05-21 221609](https://user-images.githubusercontent.com/59958031/82584323-f8912580-9bb1-11ea-86b0-1e305f3144f8.png)
 
 
 ### 3D Model File
