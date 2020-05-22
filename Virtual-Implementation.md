@@ -4,7 +4,8 @@
 ***
 
 ### Electronic Circuit Diagram
-![Super Hillar (1)](https://user-images.githubusercontent.com/59958031/80314331-917c8d00-880e-11ea-8d70-4c8dc6c18c6d.png)
+![circuit with laser](https://user-images.githubusercontent.com/59958031/82684332-06a57b80-9c70-11ea-8cbe-23008ed1192d.png)
+
 
 
 ***
