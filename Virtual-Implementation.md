@@ -1,6 +1,5 @@
 ### Bill of Materials 
-![bill of materials 1](https://user-images.githubusercontent.com/59957923/79445863-f956fa80-7ffa-11ea-8a8c-b7905df47183.png)
-
+![bill of materials 2](https://user-images.githubusercontent.com/59957923/82679953-42891280-9c69-11ea-8bfe-b3b81950a2bf.png)
 
 ***
 
@@ -11,8 +10,8 @@
 ***
 
 ### Flow Chart
-![flowchart](https://user-images.githubusercontent.com/59957923/79256846-52f9e080-7ea6-11ea-85de-84826594d35e.jpg)
 
+![flowchart 2](https://user-images.githubusercontent.com/59957923/82679857-1ff6f980-9c69-11ea-8393-5ab669509c24.png)
 
 ***
 ### Battery Sizing and Motor sizing
